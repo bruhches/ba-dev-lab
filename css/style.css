@@ -59,3 +59,23 @@
 /* V0.4 · Logistics case screenshots */
 .shot.has-image{padding:0;min-height:0;border-style:solid;background:#080b12;align-items:stretch}
 .shot.has-image img{display:block;width:100%;height:auto;object-fit:contain}
+
+/* Acessibilidade: skip-link, foco visível e movimento reduzido */
+.skip-link{position:absolute;left:16px;top:-64px;z-index:100;background:#0c0f17;color:#fff;border:1px solid var(--purple);border-radius:9px;padding:10px 14px;font-size:.82rem;font-weight:700;transition:top .2s}
+.skip-link:focus{top:12px}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+main:focus{outline:none}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .project-card:hover{transform:none}
+  .project-card:nth-child(3):hover,.project-card:nth-child(4):hover{transform:translateY(76px)}
+  .project-card:nth-child(5):hover,.project-card:nth-child(6):hover{transform:translateY(152px)}
+}
+@media (prefers-reduced-motion: reduce) and (max-width:950px){
+  .project-card:nth-child(n):hover{transform:none}
+  .project-card:nth-child(even):hover{transform:translateY(34px)}
+}
+@media (prefers-reduced-motion: reduce) and (max-width:650px){
+  .project-card:nth-child(n):hover{transform:none}
+}
