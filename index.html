@@ -10,6 +10,7 @@
   <link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
   </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
   <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="B.A Dev Lab"><img src="/_vercel/image?url=%2Fassets%2Fimg%2Fba-dev-lab-logo.png&amp;w=320&amp;q=80" srcset="/_vercel/image?url=%2Fassets%2Fimg%2Fba-dev-lab-logo.png&amp;w=320&amp;q=80 320w, /_vercel/image?url=%2Fassets%2Fimg%2Fba-dev-lab-logo.png&amp;w=640&amp;q=80 640w" sizes="145px" width="2048" height="682" alt="B.A Dev Lab" decoding="async"></a>
@@ -19,7 +20,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="conteudo" tabindex="-1">
     <section class="hero" id="inicio">
       <div class="hero-copy">
         <p class="eyebrow">B.A DEV LAB · DESENVOLVIMENTO • AUTOMAÇÃO • TECNOLOGIA</p>
@@ -34,7 +35,7 @@
     <section class="projects-section" id="projetos">
       <div class="section-heading">
         <div><p class="eyebrow">PROJETOS EM DESTAQUE</p><h2>Soluções construídas para <span>resolver.</span></h2><p class="section-copy">Cada projeto terá seu próprio case, código-fonte e, quando aplicável, uma versão para demonstração ou download.</p></div>
-        <div class="filters" aria-label="Filtrar projetos"><button class="filter active" data-filter="all">Todos</button><button class="filter" data-filter="software">Software</button><button class="filter" data-filter="automation">Automação</button><button class="filter" data-filter="web">Web</button><button class="filter" data-filter="api">APIs</button></div>
+        <div class="filters" aria-label="Filtrar projetos"><button class="filter active" data-filter="all" aria-pressed="true">Todos</button><button class="filter" data-filter="software" aria-pressed="false">Software</button><button class="filter" data-filter="automation" aria-pressed="false">Automação</button><button class="filter" data-filter="web" aria-pressed="false">Web</button><button class="filter" data-filter="api" aria-pressed="false">APIs</button></div>
       </div>
       <div class="project-grid" id="projectGrid"></div>
     </section>
