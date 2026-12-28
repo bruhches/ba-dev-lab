@@ -102,7 +102,7 @@ Projeto de automação residencial destinado à integração entre dispositivos 
 
 O desenvolvimento será documentado progressivamente no próprio portfólio.
 
-**Status:** Em planejamento
+**Status:** Em desenvolvimento
 
 ---
 
@@ -156,6 +156,10 @@ Outras tecnologias são utilizadas conforme a necessidade de cada projeto.
 ba-dev-lab/
 │
 ├── index.html
+├── favicon.svg
+├── sitemap.xml
+├── robots.txt
+├── vercel.json
 │
 ├── assets/
 │   ├── fonts/
@@ -173,6 +177,9 @@ ba-dev-lab/
 │   ├── data-validation-hub.html
 │   ├── coffee-it-support.html
 │   └── planner-automation.html
+│
+├── api/            (reserva, sem backend)
+├── docs/
 │
 └── README.md
 ```
@@ -265,4 +272,3 @@ B.A Dev Lab
 
 🟢 **Portfólio em desenvolvimento contínuo**
 
-Versão atual da interface: **V0.8.1**
